@@ -1,0 +1,24 @@
+{
+  "name": "yieldx",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-viem": "^2.0.6",
+    "@parity/hardhat-polkadot": "^0.1.9",
+    "@types/chai-as-promised": "^7.1.8",
+    "chai": "^4.5.0",
+    "solc": "^0.8.28",
+    "typescript": "~5.0.4",
+    "viem": "^2.33.3"
+  }
+}
